@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://tapanghosh.in/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=3B82F6&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Tapan+%F0%9F%91%8B;7%2B+years+building+web+%26+mobile+products;Laravel+%E2%80%A2+Node.js+%E2%80%A2+Vue+%E2%80%A2+Next.js+%E2%80%A2+Flutter;I+ship+SaaS%2C+tools+and+apps+end+to+end;Open+to+new+projects+%F0%9F%9A%80" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=3B82F6&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Tapan+Ghosh+%F0%9F%91%8B;7%2B+years+building+web+%26+mobile+products;Laravel+%E2%80%A2+Node.js+%E2%80%A2+Vue+%E2%80%A2+Next.js+%E2%80%A2+Flutter;I+ship+SaaS%2C+tools+and+apps+end+to+end;Open+to+new+projects+%F0%9F%9A%80" alt="Typing intro"/>
   </a>
 </p>
 
